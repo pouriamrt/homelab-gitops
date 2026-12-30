@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: traefik/whoami:v1.11.0
+          image: ghcr.io/pouriamrt/homelab-gitops:df049a8ada7b05f2e2d711b9bbdc9ff17cf893aa
           ports:
             - containerPort: 80
 
