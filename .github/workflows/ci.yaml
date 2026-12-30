@@ -49,7 +49,7 @@ jobs:
             --label org.opencontainers.image.source="https://github.com/$GITHUB_REPOSITORY" \
             -t "$IMAGE:$TAG" .
 
-          docker push "$IMAGE:$TAG"
+          docker push --platform linux/amd64 "$IMAGE:$TAG"
 
           sed -i "s|image: .*|image: $IMAGE:$TAG|" k8s/demo.yaml
 
